@@ -1,0 +1,11 @@
+PHP lint: 8/8 PASS
+Bash syntax: PASS
+Composer absent; Laravel integration and PowerShell not executed.
+overlay/routes/web.php
+overlay/app/Models/User.php
+overlay/app/Http/Controllers/RoleController.php
+overlay/app/Http/Controllers/AuthController.php
+overlay/database/seeders/RolePermissionSeeder.php
+overlay/database/seeders/DatabaseSeeder.php
+overlay/tests/Feature/RbacTest.php
+overlay/tests/Feature/AuthLabTest.php
